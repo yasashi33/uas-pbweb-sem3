@@ -10,7 +10,7 @@ Node.js, Express, MySQL (`mysql2/promise` + connection pool), EJS + Bootstrap,
 
 ## Cara menjalankan
 
-1. Pastikan MySQL menyala (XAMPP: `sudo /opt/lampp/lampp startmysql`).
+1. Pastikan MySQL menyala.
 2. `npm install`
 3. Salin `.env.example` menjadi `.env`, lalu sesuaikan `DB_PASSWORD` kalau MySQL-mu
    pakai password.
